@@ -75,7 +75,7 @@ export function SummaryStep({
         disabled={submitting}
         className="mt-6 min-h-12 w-full rounded-xl bg-rose-deep px-6 text-base font-medium text-white transition-colors hover:bg-rose-deep/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-deep focus-visible:ring-offset-2 disabled:opacity-50"
       >
-        {submitting ? 'Lähetetään...' : 'Varmista treffit!'}
+        {submitting ? 'Lähetetään...' : 'Vahvista treffit'}
       </button>
     </div>
   )
